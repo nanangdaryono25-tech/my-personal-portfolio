@@ -1,0 +1,87 @@
+{
+  "navbar": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "projects": "Proyek"
+  },
+  "hero": {
+    "greeting": "Halo, Saya",
+    "role": "IoT | Automation | Telemetry",
+    "tagline": "Mengembangkan sistem IoT end-to-end mulai dari hardware, firmware, komunikasi data, backend API, hingga dashboard monitoring berbasis web.",
+    "ctaProjects": "Lihat Proyek",
+    "ctaContact": "Hubungi Saya"
+  },
+  "about": {
+    "sectionTitle": "ABOUT ME",
+    "greeting": "SAYA",
+    "name": "Nanang Daryono",
+    "role": "IoT | Automation | Telemetry",
+    "bio": "Saya adalah Industrial IoT Engineer yang berpengalaman mengembangkan sistem monitoring, otomasi, dan telemetry berbasis Raspberry Pi, Node-RED, serta sensor industri.\n\nSaya membangun solusi end-to-end mulai dari integrasi perangkat keras, komunikasi data (Modbus, MQTT, RS485), backend API, hingga dashboard monitoring real-time untuk mendukung operasional di sektor pertambangan, energi, dan industri.",
+    "downloadCv": "UNDUH CV"
+  },
+  "skills": {
+    "title": "Keahlian",
+    "accent": "Teknis"
+  },
+  "experience": {
+    "title": "Pengalaman",
+    "accent": "Kerja",
+    "technologiesLabel": "Teknologi yang Digunakan",
+    "list": [
+      {
+        "company": "PT. Choice Plus Gemilang (Sharpmapping)",
+        "role": "Industrial IoT Engineer",
+        "period": "Jan 2025 - Present",
+        "location": "Tanjung Duren, Jakarta, Indonesia",
+        "description": [
+          "Merancang dan mengembangkan solusi Industrial IoT end-to-end menggunakan Raspberry Pi CM4, Node-RED, dan sensor industri untuk kebutuhan monitoring serta otomatisasi di sektor pertambangan.",
+          "Mengintegrasikan berbagai perangkat lapangan melalui Modbus RTU/TCP, RS485, MQTT, GPS, dan REST API untuk akuisisi data secara real-time ke platform cloud.",
+          "Mengembangkan sistem monitoring seperti Automatic Tank Gauging (ATG), Axle Load Monitoring, Ultrasonic Flowmeter, Fuel Monitoring, Weather Station, dan Telemetry System sesuai kebutuhan pelanggan.",
+          "Melakukan deployment, commissioning, troubleshooting, kalibrasi perangkat, serta memberikan dukungan teknis untuk memastikan sistem berjalan stabil dan andal di lingkungan operasional."
+        ],
+        "technologies": [
+          "Raspberry Pi CM4",
+          "Node-RED",
+          "Modbus RTU/TCP",
+          "MQTT",
+          "RS485",
+          "RS232",
+          "TCP/IP",
+          "CAN Bus",
+          "REST API",
+          "SQLite",
+          "Linux",
+          "GPS",
+          "Industrial Sensors"
+        ]
+      }
+    ]
+  },
+  "certificates": {
+    "title": "Sertifikat &",
+    "accent": "Penghargaan"
+  },
+  "projects": {
+    "title": "Karya",
+    "accent": "Terbaik",
+    "subtitle": "Kumpulan proyek yang telah saya bangun, mulai dari desain antarmuka hingga sistem backend yang kompleks.",
+    "drawer": {
+      "close": "Tutup",
+      "techStack": "Teknologi yang Digunakan",
+      "viewLive": "Lihat Proyek Asli",
+      "sourceCode": "Kode Sumber"
+    }
+  },
+  "contact": {
+    "title": "Hubungi",
+    "accent": "Saya",
+    "subtitle": "Punya ide proyek, pertanyaan, atau sekadar ingin menyapa? Jangan ragu untuk mengirimkan pesan. Saya selalu terbuka untuk peluang kolaborasi baru.",
+    "name": "Nama Lengkap",
+    "namePlaceholder": "Masukkan nama Anda",
+    "email": "Alamat Email",
+    "emailPlaceholder": "nama@email.com",
+    "message": "Pesan",
+    "messagePlaceholder": "Ceritakan tentang proyek atau ide Anda...",
+    "send": "Kirim Pesan"
+  }
+}

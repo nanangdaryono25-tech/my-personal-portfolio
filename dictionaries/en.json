@@ -1,0 +1,87 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "role": "IoT | Automation | Telemetry",
+    "tagline": "Developing end-to-end IoT solutions from hardware, firmware, and data communication to backend APIs and web-based monitoring dashboards.",
+    "ctaProjects": "View Projects",
+    "ctaContact": "Contact Me"
+  },
+  "about": {
+    "sectionTitle": "ABOUT ME",
+    "greeting": "I'M",
+    "name": "Nanang Daryono",
+    "role": "IoT | Automation | Telemetry",
+    "bio": "I am an Industrial IoT Engineer with experience in developing monitoring, automation, and telemetry systems using Raspberry Pi, Node-RED, and industrial sensors.\n\nI build end-to-end solutions, from hardware integration and data communication (Modbus, MQTT, RS485) to backend APIs and real-time monitoring dashboards that support operations in the mining, energy, and industrial sectors.",
+    "downloadCv": "DOWNLOAD CV"
+  },
+  "skills": {
+    "title": "Technical",
+    "accent": "Skills"
+  },
+  "experience": {
+    "title": "Work",
+    "accent": "Experience",
+    "technologiesLabel": "Technologies Used",
+    "list": [
+      {
+        "company": "PT. Choice Plus Gemilang (Sharpmapping)",
+        "role": "Industrial IoT Engineer",
+        "period": "Jan 2025 - Present",
+        "location": "Tanjung Duren, Jakarta, Indonesia",
+        "description": [
+          "Designed and developed end-to-end Industrial IoT solutions using Raspberry Pi CM4, Node-RED, and industrial sensors for monitoring and automation in the mining sector.",
+          "Integrated field devices through Modbus RTU/TCP, RS485, MQTT, GPS, and REST APIs to enable reliable real-time data acquisition and cloud connectivity.",
+          "Developed monitoring systems including Automatic Tank Gauging (ATG), Axle Load Monitoring, Ultrasonic Flowmeter, Fuel Monitoring, Weather Station, and Telemetry Systems tailored to customer requirements.",
+          "Performed deployment, commissioning, troubleshooting, device calibration, and technical support to ensure stable and reliable system performance in operational environments."
+        ],
+        "technologies": [
+          "Raspberry Pi CM4",
+          "Node-RED",
+          "Modbus RTU/TCP",
+          "MQTT",
+          "RS485",
+          "RS232",
+          "TCP/IP",
+          "CAN Bus",
+          "REST API",
+          "SQLite",
+          "Linux",
+          "GPS",
+          "Industrial Sensors"
+        ]
+      }
+    ]
+  },
+  "certificates": {
+    "title": "Certificates &",
+    "accent": "Awards"
+  },
+  "projects": {
+    "title": "Featured",
+    "accent": "Projects",
+    "subtitle": "A collection of projects I have developed, ranging from Industrial IoT solutions and embedded systems to modern web-based monitoring platforms.",
+    "drawer": {
+      "close": "Close",
+      "techStack": "Technologies Used",
+      "viewLive": "View Live Project",
+      "sourceCode": "Source Code"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "accent": "Me",
+    "subtitle": "Have a project idea, a question, or just want to say hello? Feel free to send me a message. I'm always open to new collaboration opportunities.",
+    "name": "Full Name",
+    "namePlaceholder": "Enter your full name",
+    "email": "Email Address",
+    "emailPlaceholder": "name@example.com",
+    "message": "Message",
+    "messagePlaceholder": "Tell me about your project or idea...",
+    "send": "Send Message"
+  }
+}
